@@ -41,4 +41,7 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'gtceu:assembler/ev_large_miner' })
     event.remove({ id: 'gtceu:assembler/iv_large_miner' })
     event.remove({ id: 'gtceu:assembler/luv_large_miner' })
+
+    event.remove({ output: '#c:tools/drill' })
+    event.remove({ output: '#c:tools/chainsaw' })
 }) 
