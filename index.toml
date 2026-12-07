@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "f36c8f4893e2bdfdcc5b9bd68e0ae355f3aa78a4e2443be59b07a6a307480079"
+hash = "e45e7beacf5f581e3101c24c32193944bac7671cb9c669a902561b6fe596bce2"
 
 [[files]]
 file = "mods/ae2-tangible-bookmarks.pw.toml"

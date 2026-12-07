@@ -47,4 +47,10 @@ ServerEvents.recipes(event => {
 
     event.remove({ id: 'ae2:network/blocks/spatial_anchor' })
     event.remove({ id: 'ae2:tools/matter_cannon' })
+    
+    event.replaceOutput(
+        { id: 'gtceu:extruder/nan_certificate'},
+        'gtceu:nan_certificate',
+        'hexcasting:creative_unlocker'
+    )
 }) 
