@@ -44,4 +44,7 @@ ServerEvents.recipes(event => {
 
     event.remove({ output: '#c:tools/drill' })
     event.remove({ output: '#c:tools/chainsaw' })
+
+    event.remove({ id: 'ae2:network/blocks/spatial_anchor' })
+    event.remove({ id: 'ae2:tools/matter_cannon' })
 }) 
