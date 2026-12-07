@@ -379,6 +379,10 @@ file = "moonlight-global-datapacks/DrakanHex/data/hexcasting/recipe/impetus/empt
 hash = "4c8a5fe744a3c77c12a2d30eb95280d4d6c339bea9c40c716314ced32a6fd0ea"
 
 [[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/hexcasting/recipe/spellbook.json"
+hash = "de9527160d9e79d69a8b2f6e5edfc02de7d4b2bc104247682b438293ff48fde0"
+
+[[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/hexcasting/recipe/trinket.json"
 hash = "0eb5ff274d885a7bd23cbd546c459455425687834c0b1a81443b4b2205ae2ccb"
 

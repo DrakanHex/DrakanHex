@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "c": {
+      "item": "gtceu:small_gold_spring"
+    },
+    "#": {
+      "item": "minecraft:book"
+    },
+    "o": {
+      "item": "gtceu:gold_ring"
+    },
+    "@": {
+      "item": "hexcasting:focus"
+    }
+  },
+  "pattern": [
+    "c#o",
+    "@@@",
+    "c#o"
+  ],
+  "result": {
+    "id": "hexcasting:spellbook"
+  },
+  "show_notification": true
+}
