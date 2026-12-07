@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "=": {
+      "item": "hexcasting:slate_block"
+    },
+    "+": {
+      "tag": "gtceu:circuits/hv"
+    },
+    "#": {
+      "item": "minecraft:iron_bars"
+    },
+    "$": {
+      "item": "hexcasting:quenched_allay_shard"
+    },
+    "@": {
+      "item": "gtceu:hv_machine_casing"
+    }
+  },
+  "pattern": [
+    "=+=",
+    "#$#",
+    "=@="
+  ],
+  "result": {
+    "id": "hexcasting:impetus/empty"
+  },
+  "show_notification": true
+}
