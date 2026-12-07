@@ -487,3 +487,7 @@ hash = "0eb5ff274d885a7bd23cbd546c459455425687834c0b1a81443b4b2205ae2ccb"
 [[files]]
 file = "moonlight-global-datapacks/DrakanHex/pack.mcmeta"
 hash = "8393a1a52da02b53c1bce806e3e78c4b3ae362054d4ccab2615f4cc598544ca3"
+
+[[files]]
+file = "moonlight-global-datapacks/islands-1.21.1.zip"
+hash = "a7f54fe02eca7a311d981ae2e3c2fc83006c0b93707a50fc81342b2bce0db0a2"
