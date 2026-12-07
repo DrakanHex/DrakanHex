@@ -15,6 +15,11 @@ hash = "dbd5a3feace11090f673505fc2674e04c214e6e1c34aabfc1e49127ce3e535b3"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
+metafile = true
+
+[[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "109e64bd7820513e321fc7e0cd807084c288724fc8fec7bd1fa6828089b4727c"
 metafile = true
