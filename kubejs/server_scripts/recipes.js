@@ -53,4 +53,11 @@ ServerEvents.recipes(event => {
         'gtceu:nan_certificate',
         'hexcasting:creative_unlocker'
     )
+
+    event.remove({ id: 'hexcasting:slate'})
+    event.recipes.gtceu.cutter('slate_cutting')
+        .itemInputs( 'hexcasting:slate_block' )
+        .itemOutputs( '8x hexcasting:slate' )
+        .duration(100)
+        .EUt(7)
 }) 
