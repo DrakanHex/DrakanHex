@@ -1,6 +1,94 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Advancedperipherals/world.toml"
+hash = "c35054cf2c10f51cf4903ea60ace11a873336eb601146b317587e585843150d8"
+
+[[files]]
+file = "config/CSC/config.toml"
+hash = "57baa4d0b7d2125272b157f0a08ff019b1b1117982db9c822740dc6a20694a7e"
+
+[[files]]
+file = "config/EasyAuth/extended.conf"
+hash = "4c6645f176446947b3cadf37d4f4dfc3d555f40d6ecf036e28dc357af7300172"
+
+[[files]]
+file = "config/EasyAuth/main.conf"
+hash = "09033a40fd5944635b1f8e0387bf6d5d17cd462dc8b239639ca1f959c5f0b820"
+
+[[files]]
+file = "config/EasyAuth/storage.conf"
+hash = "39378caea29920fb1ac5aaf4b9e12a0baef7abd39bf98f768a190537d06efb20"
+
+[[files]]
+file = "config/alexsmobs.toml"
+hash = "c944598fba0430e071cd9d57303a0f83dc1273fb6ccb3024b8dd15a81b3f2230"
+
+[[files]]
+file = "config/crash_assistant/config.toml"
+hash = "3bfca43b8a0c909d6020bb1c8de27f7f303db7449db924afdadd85262b47f5c9"
+
+[[files]]
+file = "config/figura.json"
+hash = "9c47a439af16b5516822327d283e412d63403365925fb848081498bdf92d9fff"
+
+[[files]]
+file = "config/hexcasting-client.toml"
+hash = "9e343bea3ab5cc0f79c85199e909081a4e7d52f887c9d7851e3b2cecb359b359"
+
+[[files]]
+file = "config/hexcessible.json"
+hash = "68e1b102f0154a4e91f51be7bea0ff3516e2bd10d7e888152f6ffb93d565a1f4"
+
+[[files]]
+file = "config/lmft.json"
+hash = "2a2ee19297afe3fc512f5cbe639349847f3e7a74616f282d24a179a17f4559ed"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "a507b132e2e7cba8eb4d4f0591b8216054bf1f3009e0d6799cdb812dc3e5cc33"
+
+[[files]]
+file = "config/sounds/event.json"
+hash = "690ecaab33f6d9d5599ffdf340b92980eaa92ea1231edd1b6d9e81553b9a3ee3"
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "e216eacc44bb4d6127f11f75f1e60841d9bcc6d5c54535c6f1b22c8f2d3a459e"
+
+[[files]]
+file = "config/yigd.json"
+hash = "1e3ccb30f8368175415bd8cefcae5fbb8bd462dcfc751eca6e5e9f6f502581a2"
+
+[[files]]
+file = "defaultconfigs/dragonsurvival-server.toml"
+hash = "e45a5c63952185c73084b5019d87ce5f92cf0a5d1b7204ce914923faba14bca5"
+
+[[files]]
+file = "defaultconfigs/hexcasting-server.toml"
+hash = "c4ac5f3ae122b8e14f351b1ba6f789a80bbaf12654897660d98dc536458d8316"
+
+[[files]]
+file = "defaultconfigs/openpartiesandclaims-default-player-config.toml"
+hash = "fa1a211f5d9b320ec68a01cfd205b8f5cf48ed95cf1216bfe6b9ef7a241690af"
+
+[[files]]
+file = "defaultconfigs/openpartiesandclaims-server-claim-config.toml"
+hash = "49fd9df93d225e5d22997a24327d5ca916bb213c2da38f621e470c9dbc6b1cae"
+
+[[files]]
+file = "defaultconfigs/openpartiesandclaims-server.toml"
+hash = "9b696cda87ca18b88df52ae9ed41ff99b46a01c40a3f081e4182841eba2a7ec6"
+
+[[files]]
+file = "defaultconfigs/refinedstorage-server.toml"
+hash = "2154abeb8ae5a4247d9cd1f4218acd6ba57b91afe7979aacff60634a19369dad"
+
+[[files]]
+file = "defaultconfigs/sophisticatedbackpacks-server.toml"
+hash = "529eb4c71f7b0df4a5b14f59fa7d280b88ff94185c1016608b916544e3814f4e"
+
+[[files]]
 file = "kubejs/server_scripts/recipes.js"
 hash = "eb4156d2c0c5a3ba18c6e90230c256a312f3d648ad32849d1fb69a39327aadca"
 
@@ -107,6 +195,11 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/createschematicchecker.pw.toml"
+hash = "39bb4c3af41437a6b7b0bff9bd91117d4e95881312aaac108cd282c117288597"
 metafile = true
 
 [[files]]
