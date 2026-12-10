@@ -1,0 +1,13 @@
+name = "HexOverpowered"
+filename = "HexOverpowered-neoforge-1.21.1-0.12.4.pre68.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PkhtCPsD/versions/4zAVQg7Q/HexOverpowered-neoforge-1.21.1-0.12.4.pre68.jar"
+hash-format = "sha512"
+hash = "23e3bfab559e312ef23e63c8e8a5f3a38cba34163f349ac60bef0782359ac9a1d6877f2bc51399eba9f68aae9425a5b637e8cd0aa486130f6a9f55b9f156e102"
+
+[update]
+[update.modrinth]
+mod-id = "PkhtCPsD"
+version = "4zAVQg7Q"
