@@ -291,6 +291,11 @@ hash = "ac589f8b9fda89ede50fc4628597dfe939a5ac7597225169e51e964329cf6a8a"
 metafile = true
 
 [[files]]
+file = "mods/hexcassetes.pw.toml"
+hash = "9a98bca4d9ed85fffa519fa3f9ef12e2297cd5fbc00e210f6ea9c394af0c7868"
+metafile = true
+
+[[files]]
 file = "mods/hexcessible-0.3.2-devel.jar"
 hash = "19c6e23deaa935bd8fa615ffdf5d2f7f047de96af2f762842e6ee1ae627527ce"
 

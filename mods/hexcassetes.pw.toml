@@ -1,0 +1,8 @@
+name = "hexcassetes"
+filename = "hexcassettes-neoforge-1.0.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Real-Luxof/hexcassettes/releases/download/v1.0.2%2B1.21.1/hexcassettes-neoforge-1.0.2+1.21.1.jar"
+hash-format = "sha256"
+hash = "107e5854323d745c6e508cda833f08ebed7b235a03fcf88bb7d35922daee242c"
