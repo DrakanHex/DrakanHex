@@ -291,6 +291,11 @@ hash = "ac589f8b9fda89ede50fc4628597dfe939a5ac7597225169e51e964329cf6a8a"
 metafile = true
 
 [[files]]
+file = "mods/hexautomata.pw.toml"
+hash = "1fdaaa00d6f2c54cd70837e47c5bd0e0087eca7a7d892dd369ccf7ddacd8e664"
+metafile = true
+
+[[files]]
 file = "mods/hexcassetes.pw.toml"
 hash = "9a98bca4d9ed85fffa519fa3f9ef12e2297cd5fbc00e210f6ea9c394af0c7868"
 metafile = true
