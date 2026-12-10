@@ -295,6 +295,11 @@ file = "mods/hexcessible-0.3.2-devel.jar"
 hash = "19c6e23deaa935bd8fa615ffdf5d2f7f047de96af2f762842e6ee1ae627527ce"
 
 [[files]]
+file = "mods/hexparse.pw.toml"
+hash = "63e43f62a8a5886c1626e5207c4e417d0e6539bca553175369dd57bafdf8fbdb"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "b67a3ec3d530be0465d1164a9505fa4eff2c32b7a7a0665431181437e5fbaefb"
 metafile = true
