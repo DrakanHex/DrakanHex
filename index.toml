@@ -295,6 +295,11 @@ file = "mods/hexcessible-0.3.2-devel.jar"
 hash = "19c6e23deaa935bd8fa615ffdf5d2f7f047de96af2f762842e6ee1ae627527ce"
 
 [[files]]
+file = "mods/hexflow.pw.toml"
+hash = "40a61260c71dab5eead82fc9509975fd31c1dc5788b588c027ba396602a377cf"
+metafile = true
+
+[[files]]
 file = "mods/hexoverpowered.pw.toml"
 hash = "adb089864ece51d6bf7be4416135b641c176c45dd7cbdbf1ec5e9fdcdb047255"
 metafile = true
