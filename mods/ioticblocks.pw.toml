@@ -1,0 +1,8 @@
+name = "ioticblocks"
+filename = "ioticblocks-neoforge-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/jackdavidson1/IoticBlocks/releases/download/1.0.2-pre-64/ioticblocks-neoforge-1.0.2.jar"
+hash-format = "sha256"
+hash = "8823e238abd35bfce151944feac85af2051b9e9b68b80b3fe5a029ecabf44543"
