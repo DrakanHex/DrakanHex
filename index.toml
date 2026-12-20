@@ -57,6 +57,10 @@ file = "config/hexoverpowered-common.toml"
 hash = "fdf5dbe590d025b8dd8899479b553ffc37cf4161ecbd1d8c66bd26d205045ba1"
 
 [[files]]
+file = "config/hexparse-common.toml"
+hash = "8a74ab49038bd78217750ba1ff91a04055ba5800157b187e1c827f79f1a49a64"
+
+[[files]]
 file = "config/lmft.json"
 hash = "2a2ee19297afe3fc512f5cbe639349847f3e7a74616f282d24a179a17f4559ed"
 
