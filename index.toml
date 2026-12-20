@@ -37,8 +37,16 @@ file = "config/hexcasting-client.toml"
 hash = "9e343bea3ab5cc0f79c85199e909081a4e7d52f887c9d7851e3b2cecb359b359"
 
 [[files]]
+file = "config/hexcasting-server.toml"
+hash = "0f0048bd9401aa6db770e8b12f148f1d2a083e8abdd29d4f53c8b2be77568128"
+
+[[files]]
 file = "config/hexcessible.json"
 hash = "68e1b102f0154a4e91f51be7bea0ff3516e2bd10d7e888152f6ffb93d565a1f4"
+
+[[files]]
+file = "config/hexoverpowered-common.toml"
+hash = "fdf5dbe590d025b8dd8899479b553ffc37cf4161ecbd1d8c66bd26d205045ba1"
 
 [[files]]
 file = "config/lmft.json"
@@ -63,10 +71,6 @@ hash = "1e3ccb30f8368175415bd8cefcae5fbb8bd462dcfc751eca6e5e9f6f502581a2"
 [[files]]
 file = "defaultconfigs/dragonsurvival-server.toml"
 hash = "e45a5c63952185c73084b5019d87ce5f92cf0a5d1b7204ce914923faba14bca5"
-
-[[files]]
-file = "defaultconfigs/hexcasting-server.toml"
-hash = "c4ac5f3ae122b8e14f351b1ba6f789a80bbaf12654897660d98dc536458d8316"
 
 [[files]]
 file = "defaultconfigs/openpartiesandclaims-default-player-config.toml"
