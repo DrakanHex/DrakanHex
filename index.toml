@@ -118,6 +118,11 @@ hash = "7d5b1fc9e2c510da951294d57947d7e1cf4e7cf53f286215f5eed21e202a5a55"
 metafile = true
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
+metafile = true
+
+[[files]]
 file = "mods/aures-dragon-survival.pw.toml"
 hash = "26efe415f944ee4c840f911db51572ba99b27c4124c8ff5d57b48a5baf0a7e2b"
 metafile = true
@@ -145,6 +150,11 @@ metafile = true
 [[files]]
 file = "mods/caelus.pw.toml"
 hash = "0f7ef948192c41fd7f18336598849763a6c3320059378825546e889d8d619eb5"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
 metafile = true
 
 [[files]]
@@ -441,6 +451,11 @@ metafile = true
 [[files]]
 file = "mods/quick-skin.pw.toml"
 hash = "164c6305fc7ecdfae2542df1842ebe121f91268c04b6abc8540c10e377ee3ecb"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
 metafile = true
 
 [[files]]
