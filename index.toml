@@ -400,6 +400,16 @@ hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
+file = "mods/lithosphere.pw.toml"
+hash = "3c1c320f3f64f85c3c7f9575bbbed68d2b5a74ba84437597ebc738da973687e3"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "3c49abb807e720c647591d5608a00a2349e3b4522736cb094b36c0229781d1f1"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "8cb7b4c61aaf6e888ca4507c8b1691e70f6e64bbd9e9d75f163a2facdaa7bc9f"
 metafile = true
@@ -427,6 +437,11 @@ metafile = true
 [[files]]
 file = "mods/new-visual-keybing.pw.toml"
 hash = "a45377247f6a4f5edc77b7247d37f39cbb02b52f0acfb5d577f709de51164868"
+metafile = true
+
+[[files]]
+file = "mods/noisiumed.pw.toml"
+hash = "d43c8efb152ef11a6fb75d9c6c95d5cc21166ccb083b96c11456b1059a21a861"
 metafile = true
 
 [[files]]
@@ -492,6 +507,11 @@ metafile = true
 [[files]]
 file = "mods/strut-your-stuff.pw.toml"
 hash = "aa89e067824ca42d818a81a6d02ce5296ce662d834c35dd2ff0d81189d3bc3f9"
+metafile = true
+
+[[files]]
+file = "mods/wwoo.pw.toml"
+hash = "1960c304ef7e5eb391934e0c102fd3346afe586cd5df5efb0cd7235e0a583634"
 metafile = true
 
 [[files]]
