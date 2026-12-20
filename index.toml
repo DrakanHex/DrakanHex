@@ -37,6 +37,10 @@ file = "config/hexautomata-common.toml"
 hash = "66374181713a1d2b10c9aa6221394c8608282e9000e40efa77f6ae0e9f2c438b"
 
 [[files]]
+file = "config/hexcassettes.json"
+hash = "c800342281b57ff03e2ebf44fee0e5a5c33a40d03786b9d3fae1d728e4210078"
+
+[[files]]
 file = "config/hexcasting-client.toml"
 hash = "9e343bea3ab5cc0f79c85199e909081a4e7d52f887c9d7851e3b2cecb359b359"
 
