@@ -46,7 +46,7 @@ hash = "9e343bea3ab5cc0f79c85199e909081a4e7d52f887c9d7851e3b2cecb359b359"
 
 [[files]]
 file = "config/hexcasting-server.toml"
-hash = "0f0048bd9401aa6db770e8b12f148f1d2a083e8abdd29d4f53c8b2be77568128"
+hash = "a21f71bdf47d82b0e26a392ffccd849d0be0af8d329c0d4f53ee7134ba7e160e"
 
 [[files]]
 file = "config/hexcessible.json"

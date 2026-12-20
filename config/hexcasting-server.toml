@@ -18,7 +18,7 @@ doesTrueNameHaveAmbit = false
 	#Should items fly out of the player's inventory when using Greater Teleport?
 	greaterTeleportSplatsItems = false
 	#Resource locations of disallowed actions. Trying to cast one of these will result in a mishap. For example, hexcasting:get_caster will prevent Mind's Reflection.
-	actionDenyList = ["hexoverpowered:yjsp_media", "hexoverpowered:mind_env/schedule", "hexoverpowered:mind_env/running_code", "hexoverpowered:factor_cut"]
+	actionDenyList = ["hexoverpowered:yjsp_media", "hexoverpowered:mind_env/schedule", "hexoverpowered:mind_env/running_code", "hexoverpowered:factor_cut", "hexflow:for_range/cube", "hexflow:for_range/cube/pure", "hexflow:for_range/line", "hexflow:for_range/line/pure", "hexflow:for_range/floodfill", "hexflow:for_range/floodfill/pure"]
 	#Maps resource locations to the scaling factor for that specific action's media cost. For example, hexcasting:add_motion 3 will make Impulse cost 3x as much.
 	costRescaleList = []
 	#All media costs, except for actions in the #hexcasting:cannot_modify_cost tag, will be multiplied by this value.If you want to modify the cost of an action in that tag, use the per-action list above.
