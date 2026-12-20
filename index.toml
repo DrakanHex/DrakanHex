@@ -305,6 +305,10 @@ file = "mods/hexcessible-0.3.2-devel.jar"
 hash = "19c6e23deaa935bd8fa615ffdf5d2f7f047de96af2f762842e6ee1ae627527ce"
 
 [[files]]
+file = "mods/hexdebug-0.8.1-violetker-alexyzer-1012c8a.jar"
+hash = "a0886172675c1e657c9ff40224abeabc86fe0501f2019c3b28b34ab750116af0"
+
+[[files]]
 file = "mods/hexflow.pw.toml"
 hash = "40a61260c71dab5eead82fc9509975fd31c1dc5788b588c027ba396602a377cf"
 metafile = true
