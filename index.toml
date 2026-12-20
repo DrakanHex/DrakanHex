@@ -350,8 +350,23 @@ hash = "63e43f62a8a5886c1626e5207c4e417d0e6539bca553175369dd57bafdf8fbdb"
 metafile = true
 
 [[files]]
+file = "mods/ibo.pw.toml"
+hash = "7481a17ddf708c5e8412ae964fae53b5a817a6a55bddf868526a4bb42ab2ff6b"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "b67a3ec3d530be0465d1164a9505fa4eff2c32b7a7a0665431181437e5fbaefb"
+metafile = true
+
+[[files]]
+file = "mods/incendium.pw.toml"
+hash = "391f5b0b0fcae3ce77be6ab211435228faec79cb92c50d69471c52ba36b139d6"
+metafile = true
+
+[[files]]
+file = "mods/infernal-expansion-redux.pw.toml"
+hash = "b3b5b73b0eaf3fff4357ddcf7e206f1016267515e90c599d6fb1c7204a10d187"
 metafile = true
 
 [[files]]
