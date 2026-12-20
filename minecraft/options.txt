@@ -42,6 +42,17 @@ bobView:true
 toggleCrouch:false
 toggleSprint:false
 darkMojangStudiosBackground:false
+key_dragonsurvival.keybind.toggle_flight:key.keyboard.unknown
+key_dragonsurvival.keybind.use_ability:key.keyboard.unknown
+key_dragonsurvival.keybind.toggle_abilities:key.keyboard.unknown
+key_dragonsurvival.keybind.next_ability:key.keyboard.unknown
+key_dragonsurvival.keybind.previous_ability:key.keyboard.unknown
+key_dragonsurvival.keybind.ability1:key.keyboard.unknown
+key_dragonsurvival.keybind.ability2:key.keyboard.unknown
+key_dragonsurvival.keybind.ability3:key.keyboard.unknown
+key_dragonsurvival.keybind.ability4:key.keyboard.unknown
+key_dragonsurvival.keybind.spin_ability:key.keyboard.unknown
+key_dragonsurvival.keybind.free_look:key.keyboard.unknown
 hideLightningFlashes:false
 hideSplashTexts:false
 mouseSensitivity:0.5
