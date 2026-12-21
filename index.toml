@@ -649,3 +649,8 @@ metafile = true
 [[files]]
 file = "moonlight-global-datapacks/islands-1.21.1.zip"
 hash = "a7f54fe02eca7a311d981ae2e3c2fc83006c0b93707a50fc81342b2bce0db0a2"
+
+[[files]]
+file = "moonlight-global-datapacks/villages-revamped.pw.toml"
+hash = "f63dbdf0215f7fe861e71565f5e81dff1e9fef40788b3302d554b747a7b41b45"
+metafile = true
