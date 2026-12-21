@@ -69,6 +69,10 @@ file = "config/modernfix-mixins.properties"
 hash = "a507b132e2e7cba8eb4d4f0591b8216054bf1f3009e0d6799cdb812dc3e5cc33"
 
 [[files]]
+file = "config/phantasm.json"
+hash = "6e884c1974c107b4aa2feac878e2918724619088f28c414ae2124da76bcb8638"
+
+[[files]]
 file = "config/sounds/event.json"
 hash = "690ecaab33f6d9d5599ffdf340b92980eaa92ea1231edd1b6d9e81553b9a3ee3"
 
@@ -255,6 +259,11 @@ metafile = true
 [[files]]
 file = "mods/emiaccelerator.pw.toml"
 hash = "e9fbc5439ee6f35669a9e3dc7eedd1244bd173caba3045b45d9ee6c7e5a4f2ef"
+metafile = true
+
+[[files]]
+file = "mods/ends-phantasm.pw.toml"
+hash = "e99bc192266affa7203e3536f96a9a584e2fb348a20d780a7c0afcb60623fa7d"
 metafile = true
 
 [[files]]
