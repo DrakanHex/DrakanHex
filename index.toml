@@ -479,6 +479,16 @@ hash = "d43c8efb152ef11a6fb75d9c6c95d5cc21166ccb083b96c11456b1059a21a861"
 metafile = true
 
 [[files]]
+file = "mods/nuit-interop.pw.toml"
+hash = "cdc359ad4996d0fac1ba6c6252615c8f9955f25ce4d06d312569540e5de88cc8"
+metafile = true
+
+[[files]]
+file = "mods/nuit.pw.toml"
+hash = "15126598129d1c4d89166e1d326a2120c959d9446ab51b6855e5f82057114b81"
+metafile = true
+
+[[files]]
 file = "mods/omni-wheel.pw.toml"
 hash = "e54180c3fc730b6bc60f1ef3a697aa32db9b52f6c7d7fce096287b10e8eb9406"
 metafile = true
@@ -653,4 +663,14 @@ hash = "a7f54fe02eca7a311d981ae2e3c2fc83006c0b93707a50fc81342b2bce0db0a2"
 [[files]]
 file = "moonlight-global-datapacks/villages-revamped.pw.toml"
 hash = "f63dbdf0215f7fe861e71565f5e81dff1e9fef40788b3302d554b747a7b41b45"
+metafile = true
+
+[[files]]
+file = "resourcepacks/bettersky.pw.toml"
+hash = "a99feb5d8918423ddede0e8a190d714e1ce6060eb80029af3abc739c968a6f1a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/cubic-sun-moon.pw.toml"
+hash = "6d198fcead3ae516d33d9011f3ecf9717a72b963aadea7a6b3ad7f0c7cada070"
 metafile = true

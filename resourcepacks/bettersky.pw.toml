@@ -1,0 +1,13 @@
+name = "Better Sky"
+filename = "§fBetter §4§lSky §71.21.5.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Zrixe2pD/versions/WOoOAQPQ/%C2%A7fBetter%20%C2%A74%C2%A7lSky%20%C2%A771.21.5.zip"
+hash-format = "sha512"
+hash = "b2ffba4f0dfe7453430acebec72039ad4e4deb523f5627b3b05d0bf5dffcddb5520ee6bd35cd3c406e6065d154361744dcec11c4f67ecdad2c3105e2d71e0653"
+
+[update]
+[update.modrinth]
+mod-id = "Zrixe2pD"
+version = "WOoOAQPQ"
