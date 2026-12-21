@@ -168,6 +168,11 @@ hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
+file = "mods/bigger-better-end-cities.pw.toml"
+hash = "2cec0c13f26ed2a2ab992c4ae1d966a9c6946a49732ff582e02f038bfe8ea91b"
+metafile = true
+
+[[files]]
 file = "mods/caelus.pw.toml"
 hash = "0f7ef948192c41fd7f18336598849763a6c3320059378825546e889d8d619eb5"
 metafile = true
@@ -610,6 +615,11 @@ hash = "0eb5ff274d885a7bd23cbd546c459455425687834c0b1a81443b4b2205ae2ccb"
 [[files]]
 file = "moonlight-global-datapacks/DrakanHex/pack.mcmeta"
 hash = "8393a1a52da02b53c1bce806e3e78c4b3ae362054d4ccab2615f4cc598544ca3"
+
+[[files]]
+file = "moonlight-global-datapacks/better-end-cities-vanilla.pw.toml"
+hash = "2ff2d6f3da174f091458237889646eb35821a5d751c5a750eaf9b689671d722f"
+metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/islands-1.21.1.zip"
