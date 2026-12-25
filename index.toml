@@ -772,11 +772,11 @@ hash = "a99feb5d8918423ddede0e8a190d714e1ce6060eb80029af3abc739c968a6f1a"
 metafile = true
 
 [[files]]
-file = "resourcepacks/cubic-sun-moon.pw.toml"
-hash = "6d198fcead3ae516d33d9011f3ecf9717a72b963aadea7a6b3ad7f0c7cada070"
+file = "resourcepacks/cc-gregtech-merged-pack.pw.toml"
+hash = "19497d61f0303e31b8f90341e51b886695054bc91cacad797024ca29ebd26428"
 metafile = true
 
 [[files]]
-file = "resourcepacks/drakanhex-cc-gregtech-merged-pack.pw.toml"
-hash = "be8eb52326962dd6a4acb0ee6a140ea107b75a43e9436f88d599921d090911ab"
+file = "resourcepacks/cubic-sun-moon.pw.toml"
+hash = "6d198fcead3ae516d33d9011f3ecf9717a72b963aadea7a6b3ad7f0c7cada070"
 metafile = true

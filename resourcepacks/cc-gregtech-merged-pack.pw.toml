@@ -1,0 +1,15 @@
+name = "cc-gregtech-merged-pack"
+filename = "DrakanHex-cc-gregtech-merged-pack-1.21.1.zip"
+side = "both"
+
+[download]
+url = "https://github.com/DrakanHex/cc-gregtech-merged-pack/releases/download/1.0.0/DrakanHex-cc-gregtech-merged-pack-1.21.1.zip"
+hash-format = "sha256"
+hash = "a7442da2fb3a69bed8de43b6473944d342797ea079b1105c8fdf92e7dced8a84"
+
+[update]
+[update.github]
+branch = "main"
+regex = "."
+slug = "DrakanHex/cc-gregtech-merged-pack"
+tag = "1.0.0"

@@ -1,8 +1,0 @@
-name = "DrakanHex-cc-gregtech-merged-pack"
-filename = "1.0.0.zip"
-side = "client"
-
-[download]
-url = "https://github.com/DrakanHex/cc-gregtech-merged-pack/archive/refs/tags/1.0.0.zip"
-hash-format = "sha256"
-hash = "a7442da2fb3a69bed8de43b6473944d342797ea079b1105c8fdf92e7dced8a84"
