@@ -610,11 +610,11 @@ metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/computer_advanced.json"
-hash = "ba79396994bccabacd734e127b1c8a185465b47291340904e9a6b595165bd60c"
+hash = "e269df1e8f45c06c7245bb89df251e84311c9ac31a9bf46ba87e41069fa29314"
 
 [[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/pocket_computer_advanced.json"
-hash = "fa039107cf4ff420ef4959f3f5740a85b8434164155a0c39021f259cc58b3423"
+hash = "478b5aeb93cf9c773457d2f7aa109ad48e49f558c29f790fa61c60fa15d51a51"
 
 [[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/turtle_advanced.json"
