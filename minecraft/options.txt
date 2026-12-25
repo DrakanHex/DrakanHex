@@ -59,7 +59,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["gtceu:dynamic_assets","serilum_mod_translations","vanilla","fabric","mod_resources","moonlight:merged_pack","file/cubic-sun-moon-v1.8.5.zip","file/§fBetter §4§lSky §71.21.5.zip"]
+resourcePacks:["gtceu:dynamic_assets","serilum_mod_translations","vanilla","fabric","mod_resources","moonlight:merged_pack","file/cubic-sun-moon-v1.8.5.zip","file/§fBetter §4§lSky §71.21.5.zip","file/DrakanHex-cc-gregtech-merged-pack-1.21.1.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:ru_ru
