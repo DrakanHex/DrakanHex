@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "-": {
+      "item": "gtceu:aluminium_plate"
+    },
+    "T": {
+      "item": "gtceu:lv_emitter"
+    },
+    "#": {
+      "tag": "gtceu:circuits/mv"
+    },
+    "@": {
+      "item": "gtceu:mv_electric_motor"
+    }
+  },
+  "pattern": [
+    "-T-",
+    "-#-",
+    "-@-"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:disk_drive"
+  }
+}

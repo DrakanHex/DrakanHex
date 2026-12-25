@@ -609,16 +609,48 @@ hash = "1a33e6d64e88ad59b65d126c6457d582e62724167349ea184eb237435298985e"
 metafile = true
 
 [[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/cable.json"
+hash = "cd6267fa373c1e78507a5274da246011def282c3f1c021b10552aba95315e583"
+
+[[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/computer_advanced.json"
 hash = "e269df1e8f45c06c7245bb89df251e84311c9ac31a9bf46ba87e41069fa29314"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_drive.json"
+hash = "e978bffb78a479a974084feeb439ca2cf010d3c0f35f357c6c94534b35e0f9ff"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/monitor_advanced.json"
+hash = "5fdb65e1c397f7574a4a08b8eac4d86985ddfa177ec77e531f5d7640ebac4d47"
 
 [[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/pocket_computer_advanced.json"
 hash = "478b5aeb93cf9c773457d2f7aa109ad48e49f558c29f790fa61c60fa15d51a51"
 
 [[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/printer.json"
+hash = "e2eafc4c9dff8281b010af0f2d88cef34f02b3f4b767ee79589e9c093bae5cb6"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/speaker.json"
+hash = "3c9249a5f39515c0df454071364318bf367e4187ec4965ebec5b9614b1f9bd54"
+
+[[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/turtle_advanced.json"
 hash = "07c583a9957830fe502ec977bdd9e515d40e01fe0afb0965da88b13d06e3e174"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/wired_modem.json"
+hash = "b3c007679b0986e61d55118e66b83537e0db91b18dbd48ed2904b93e0632066b"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/wireless_modem_advanced.json"
+hash = "c462cbd612b061f12fd417d740b7dfb25dc96dfd2d1c8576087ee30b00b12e53"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/wireless_modem_normal.json"
+hash = "c8675a9ae9f0faffea3cd0dd5ac86e70d5751c489f956426225e2eab50b018c7"
 
 [[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/hexcasting/recipe/artifact.json"

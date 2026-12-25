@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "i": {
+      "item": "gtceu:steel_screw"
+    },
+    "=": {
+      "item": "gtceu:double_steel_plate"
+    },
+    "e": {
+      "item": "gtceu:lv_emitter"
+    },
+    "#": {
+      "tag": "gtceu:circuits/mv"
+    },
+    "s": {
+      "item": "gtceu:lv_sensor"
+    }
+  },
+  "pattern": [
+    "i=i",
+    "e#s",
+    "i=i"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:wireless_modem_normal"
+  }
+}

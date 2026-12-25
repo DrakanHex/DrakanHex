@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "-": {
+      "item": "gtceu:aluminium_plate"
+    },
+    "O": {
+      "item": "minecraft:note_block"
+    },
+    "#": {
+      "tag": "gtceu:circuits/mv"
+    }
+  },
+  "pattern": [
+    "---",
+    "-O-",
+    "-#-"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:speaker"
+  }
+}

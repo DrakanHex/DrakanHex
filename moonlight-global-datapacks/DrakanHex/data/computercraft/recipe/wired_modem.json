@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "i": {
+      "item": "gtceu:steel_screw"
+    },
+    "-": {
+      "item": "gtceu:steel_plate"
+    },
+    "#": {
+      "tag": "gtceu:circuits/mv"
+    }
+  },
+  "pattern": [
+    "i-i",
+    "-#-",
+    "i-i"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:wired_modem"
+  }
+}

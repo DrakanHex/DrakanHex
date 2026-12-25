@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "i": {
+      "item": "gtceu:steel_screw"
+    },
+    "-": {
+      "item": "gtceu:steel_plate"
+    },
+    "@": {
+      "item": "gtceu:hv_field_generator"
+    }
+  },
+  "pattern": [
+    "i-i",
+    "-@-",
+    "i-i"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:wireless_modem_advanced"
+  }
+}
