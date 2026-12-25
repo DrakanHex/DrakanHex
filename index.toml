@@ -617,6 +617,70 @@ file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/computer_
 hash = "e269df1e8f45c06c7245bb89df251e84311c9ac31a9bf46ba87e41069fa29314"
 
 [[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_1.json"
+hash = "69851ba7656d43abf73af605a2f58ec2669456959486402971a4a7b4c6264f2c"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_10.json"
+hash = "24aac16b9d62ed977c87148c92bfdd429d1d9c5ba8e56109a36ee03e49f18f92"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_11.json"
+hash = "c71689108f96de5208c45db8dd1e78ad207a03a5d77472a895e7b025bbdf62fc"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_12.json"
+hash = "a9e2a42dbd7468ee1835218e55fa1bf18de1185358646561ca578b80bf363b34"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_13.json"
+hash = "92bd1ca4f87a54b616ace2e86e9d0a340628430e7cd0972ebac41597f484f60e"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_14.json"
+hash = "95058196bcd840c0959ae0415adb43981977a50762aa80a7296b126d12b31e0b"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_15.json"
+hash = "04dbba8d34bfd1f96d7b63878417c110c1a7522f747adc9dd48c2a56e8522543"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_16.json"
+hash = "619a3d57b87962ad1cc18b22bb44d93b368d4f8e08037b8f4b5a815ab40a2db8"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_2.json"
+hash = "22c36e83ac63c145bdfe0b9e1c0f44d5075057ec35300d3cfa6e6b2357f55428"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_3.json"
+hash = "5b6240e83974b75fc90dc680c864b05cbde415d6d7118df6c70a69b25025336f"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_4.json"
+hash = "3afd3639a4a936e7828503469d9ad9751f57fd8948c77e93c217d339ae9a47cd"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_5.json"
+hash = "92143871d0e52bc3bcf05040a2079bcd52b1ce715cd0f28549ec0718fadd3722"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_6.json"
+hash = "b67c9b4cfb129da018aaf622845a1bd7f90a454b69d938e62ad2faae6d6a6d70"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_7.json"
+hash = "9d320ddd0e138320a080c62d763c509d37046ec3cb8b07cfd9c03c0438093577"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_8.json"
+hash = "d2520cb8275f7eb455e29ac94d05d893b88693d080e2b46cd82698941ab97404"
+
+[[files]]
+file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_9.json"
+hash = "a352dba06e834bbe5feed20be1c61476b06fe029338299a20f947e19238efb36"
+
+[[files]]
 file = "moonlight-global-datapacks/DrakanHex/data/computercraft/recipe/disk_drive.json"
 hash = "e978bffb78a479a974084feeb439ca2cf010d3c0f35f357c6c94534b35e0f9ff"
 

@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "computercraft:disk",
+  "pattern": [
+    "?*?",
+    "|-|",
+    "?*?"
+  ],
+  "key": {
+    "*": {
+      "item": "gtceu:small_magnetic_iron_dust"
+    },
+    "|": {
+      "item": "gtceu:steel_plate"
+    },
+    "-": {
+      "item": "gtceu:polyethylene_foil"
+    },
+    "?": {
+      "tag": "c:dyes/white"
+    }
+  },
+  "result": {
+    "components": {
+      "minecraft:dyed_color": {
+        "rgb": 15790320,
+        "show_in_tooltip": false
+      }
+    },
+    "count": 1,
+    "id": "computercraft:disk"
+  }
+}
